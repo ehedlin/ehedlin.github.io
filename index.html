@@ -7,10 +7,11 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
   <title>Eric Hedlin</title>
-  <meta name="description" content="A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
-">
+  <meta name="description" content="Eric Hedlin is a Senior Engineer at Qualcomm in San Diego working on vision-language models. PhD in Computer Science, University of British Columbia.">
 
-  <link rel="shortcut icon" href="./assets/img/favicon.ico"> 
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+  <link rel="icon" type="image/png" href="./assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/img/favicon.png">
 
   <link rel="stylesheet" href="./assets/css/main.css">
   <link rel="canonical" href="/">
@@ -38,6 +39,12 @@
         </label>
 
         <div class="trigger">
+          <a class="page-link cv" href="./assets/CV/Eric_Hedlin_CV.pdf" target="_blank">
+            <span class="icon"></span> CV
+          </a>
+          <a class="page-link resume" href="./assets/CV/Eric_Hedlin_Resume.pdf" target="_blank">
+            <span class="icon"></span> Resume
+          </a>
           <a class="page-link scholar" href="https://scholar.google.ca/citations?hl=en&user=x6t__GoAAAAJ">
             <span class="icon"></span> Google Scholar
           </a>
@@ -70,29 +77,52 @@
     <article class="post-content <strong>Eric Hedlin</strong> clearfix">
     
     <div class="profile col one right">
-        <img class="one" src="./assets/img/2023_K2_SwimmingCanadaAthletePhoto.png" width="256" height=auto>
+        <img class="one" src="./assets/img/2023_K2_SwimmingCanadaAthletePhoto.png" alt="Portrait of Eric Hedlin" width="256" height=auto>
     </div>
     <p>
-      I have successfully defended my PhD thesis at the 
-      <a href="https://vision.cs.ubc.ca/">University of British Columbia</a> 
-      under the supervision of <a href="https://www.cs.ubc.ca/~kmyi/">Prof. Kwang Moo Yi</a>. 
-      My research focused on leveraging large pre-trained diffusion models to perform tasks 
-      which they were not directly trained for, exploring methods to efficiently adapt 
-      these powerful 'world models' to a wide variety of new tasks.
+        I'm a Senior Engineer on Qualcomm's Perception team in San Diego, where I research vision-language
+        models, focusing on how to efficiently inject visual information into language models.
     </p>
     <p>
-        I recently completed a three-month internship with the Qualcomm Perception team in San Diego, 
-        where I worked under <a href="https://s-mahajan.github.io/">Shweta Mahajan</a>, and have now joined them as a full-time researcher.
+        I completed my PhD in Computer Science at the
+        <a href="https://www.cs.ubc.ca/">University of British Columbia</a> in 2025,
+        supervised by <a href="https://www.cs.ubc.ca/~kmyi/">Prof. Kwang Moo Yi</a>.
+        My doctoral research explored how large pretrained diffusion models can take on tasks they
+        weren't trained for, and how to adapt them efficiently. During my PhD I interned with the same
+        team at Qualcomm, where I worked with <a href="https://s-mahajan.github.io/">Shweta Mahajan</a> on HyperNet Fields.
     </p>
     <p>
-        Outside of academia, I was on the Canadian national team for 12 years, representing Canada
-        in international swimming competitions. I won multiple medals, 
-        including a silver and bronze at the World Aquatic Championships in open water swimming.
+        Outside of work, I swam for the Canadian national team for 12 years, winning silver and bronze
+        in open water at the World Aquatics Championships.
     </p>
 
 
 <h2>Publications</h2>
-<h3>2024</h3>
+<h3>2026</h3>
+
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+  <tr>
+    <tr>
+      <td width="35%" valign="middle">
+              <img src="./assets/paper_images/MinorAdjustVideo.jpg" alt="Generated videos before and after slightly adjusting the user's bounding box; afterwards the turtle and jellyfish sit inside the box" style="vertical-align:middle; width: 100%; margin:0px 10px; border-radius:0%" /> 
+      </td>
+      <td valign="top" width="85%">
+        <p>
+            <a href="https://ubc-vision.github.io/MinorAdjustVideo/docs/webpage/index.html"><b>Making Video Models Adhere to User Intent with Minor Adjustments</b></a>
+            <br />
+            Daniel Ajisafe, <b>Eric Hedlin</b>, Helge Rhodin, Kwang Moo Yi
+            <br />
+            TMLR 2026
+            <details>
+              <summary>Summary  </summary>            
+                <p class="message">Text-to-video models can take a bounding box from the user to say where an object should appear, but they often follow it poorly. This work shows that shifting the box slightly, so that it lines up with where the model's internal attention is already focused, improves both the quality of the video and how closely it follows the requested layout. A smooth, differentiable mask makes the position of the box something that can be optimized directly, and a user study supports the improvement.</p> </details>
+        </p>  
+      </td>
+    </tr>
+  </tr>
+</table>
+
+<h3>2025</h3>
 
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
   <tr>
@@ -118,6 +148,30 @@
     </tr>
   </tr>
 </table>
+
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+  <tr>
+    <tr>
+      <td width="35%" valign="middle">
+              <img src="./assets/paper_images/NESI.png" alt="A Buddha statue represented as the intersection of several height-field surfaces" style="vertical-align:middle; width: 100%; margin:0px 10px; border-radius:0%" /> 
+      </td>
+      <td valign="top" width="85%">
+        <p>
+            <a href="https://arxiv.org/abs/2409.06030"><b>NESI: Neural Explicit-Shape-Intersection-Based Geometry Representation</b></a>
+            <br />
+            Congyi Zhang, Jinfan Yang, <b>Eric Hedlin</b>, Suzuran Takikawa, Nicholas Vining, Kwang Moo Yi, Wenping Wang, Alla Sheffer
+            <br />
+            ACM Transactions on Graphics, 2025
+            <details>
+              <summary>Summary  </summary>            
+                <p class="message">NESI is a compact, learned way to represent 3D shapes. Each shape is described as the intersection of a small number of height-field surfaces: a pair of opposing height fields that form a tight outer hull, plus a few more that carve in the remaining detail. Every height field is stored as a small neural function over a 2D domain, so the result supports both inside/outside queries and direct surface parameterization for tasks such as texturing. At similar parameter counts it approximates shapes more accurately than earlier representations, especially when the parameter budget is small.</p> </details>
+        </p>  
+      </td>
+    </tr>
+  </tr>
+</table>
+
+<h3>2024</h3>
 
 <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
   <tr>
@@ -180,7 +234,7 @@
                 <b>Eric Hedlin<sup>*</sup></b>, Jinfan Yang<sup>*</sup>, Nicholas Vining, Kwang Moo Yi, Alla Sheffer.
 
                 <br />
-                April 2023
+                arXiv 2023
       <details>
                   <summary>Abstract  </summary>            
                     <p class="message">We introduce CN-DHF (Compact Neural Double-Height-Field), a novel hybrid neural implicit 3D shape representation that is dramatically more compact than the current state of the art. Our representation leverages Double-Height-Field (DHF) geometries, defined as closed shapes bounded by a pair of oppositely oriented height-fields that share a common axis, and leverages the following key observations: DHFs can be compactly encoded as 2D neural implicits that capture the maximal and minimal heights along the DHF axis; and typical closed 3D shapes are well represented as intersections of a very small number (three or fewer) of DHFs. We represent input geometries as CNDHFs by first computing the set of DHFs whose intersection well approximates each input shape, and then encoding these DHFs via neural fields. Our approach delivers high-quality reconstructions, and reduces the reconstruction error by a factor of 2:5 on average compared to the state-of-the-art, given the same parameter count or storage capacity. Compared to the best-performing alternative, our method produced higher accuracy models on 94% of the 400 input shape and parameter count combinations tested.</p> </details>
@@ -207,7 +261,7 @@
       <p>
         <a href="https://arxiv.org/abs/2205.00076"><b>A Simple Method to Boost Human Pose Estimation Accuracy by Correcting the Joint Regressor for the Human3.6m Dataset</b></a>
         <br /><b>Eric Hedlin</b>, Helge Rhodin, Kwang Moo Yi<br />
-        May 2022
+        CRV 2022
         <details>
           <summary>Abstract  </summary>            
             <p class="message">Many human pose estimation methods estimate Skinned Multi-Person Linear (SMPL) models and regress the human joints from these SMPL estimates. In this work, we show that the most widely used SMPL-to-joint linear layer (joint regressor) is inaccurate, which may mislead pose evaluation results. To achieve a more accurate joint regressor, we propose a method to create pseudo-ground-truth SMPL poses, which can then be used to train an improved regressor. Specifically, we optimize SMPL estimates coming from a state-of-the-art method so that its projection matches the silhouettes of humans in the scene, as well as the ground-truth 2D joint locations. While the quality of this pseudo-ground-truth is challenging to assess due to the lack of actual ground-truth SMPL, with the Human 3.6m dataset, we qualitatively show that our joint locations are more accurate and that our regressor leads to improved pose estimations results on the test set without any need for retraining. We release our code and joint regressor at <a href="https://github.com/ubc-vision/joint-regressor-refinement">this https URL</a></p> </details>
@@ -246,18 +300,6 @@
       </div>
     </div>
 
-    <footer>
-
-  <div class="wrapper">
-    &copy; Copyright 2020 Gopal Sharma.
-    Powered by <a href="http://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-
-    
-  </div>
-
-</footer>
-
-
     <!-- Load jQuery -->
 <script src="//code.jquery.com/jquery-1.12.4.min.js"></script>
 
@@ -283,17 +325,6 @@
 <!-- Include custom icon fonts -->
 <link rel="stylesheet" href="./assets/css/fontawesome-all.min.css">
 <link rel="stylesheet" href="./assets/css/academicons.min.css">
-
-<!-- Google Analytics -->
-<script>
-(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-ga('create', 'UA-XXXXXXXXX', 'auto');
-ga('send', 'pageview');
-</script>
 
 
   </body>
